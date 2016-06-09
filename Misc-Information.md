@@ -1,0 +1,3 @@
+* [Securing a Server with LetsEncrypt in Digital Ocean for Apache](https://www.digitalocean.com/community/tutorials/how-to-secure-apache-with-let-s-encrypt-on-ubuntu-16-04) - This improves security of data interaction(uses https instead of http in the browser)
+* [Creating a Swap File](http://www.cyberciti.biz/faq/linux-add-a-swap-file-howto/) - This is required some times if a server has very low ram but, higher memory is required temporarily, the swap file helps the process use it to complete the process. If there will be a constant demand for memory, it is advised to increase the ram for the server.
+* To displays all the environmental variables - `printenv`
