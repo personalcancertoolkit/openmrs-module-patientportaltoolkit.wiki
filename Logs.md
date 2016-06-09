@@ -1,3 +1,5 @@
+The logs for this project can be divided into three streams namely Apache Access Logging, Tomcat Access Logging and Tomcat Action/Event Logging. This allows us to maintain proper logs.
+
 ## Apache Access Logging
 
 * Apache log settings file - `/etc/apache2/apache2.conf`
