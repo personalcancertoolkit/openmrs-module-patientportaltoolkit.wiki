@@ -63,17 +63,27 @@ IncludeOptional sites-enabled/*.conf
 * Tomcat User Action Logs Lines - 
 ```
 <appender name="PPTLogs" class="org.apache.log4j.RollingFileAppender">
-	<param name="append" value="false"/>
-	<param name="maxFileSize" value="100KB" />
-	<param name="maxBackupIndex" value="5" />
-	<param name="file" value="pptinfo.log"/>
-	<layout class="org.apache.log4j.PatternLayout">
-	<param name="ConversionPattern" value="%d{dd MMM yyyy HH:mm:ss,SSS}~%p~%c{1}%m%n"/>
-	</layout>
-</appender>
+		<param name="append" value="false"/>
+		<param name="maxFileSize" value="100KB" />
+		<param name="maxBackupIndex" value="5" />
+		<param name="file" value="/usr/share/tomcat6/.OpenMRS/pptinfo.log"/>
+		<layout class="org.apache.log4j.PatternLayout">
+			<param name="ConversionPattern" value="%d{dd MMM yyyy HH:mm:ss,SSS zzz} %p %c{1} %m %n"/>
+		</layout>
+	</appender>
 
 <logger name="org.openmrs.module.patientportaltoolkit">
 	<level value="INFO" />
 	<appender-ref ref="PPTLogs"/>
 	</logger>
+```
+
+The file location can be /usr/share/tomcat6/.OpenMRS/ (where OpenMRS files are generally stored) or it can be specified at any location that tomcat can write to.
+
+The format of the data is 
+```
+date time timezone messageType fileLoggingTheMessage userID username functionToken url methodType clientBrowserAndSystem
+
+example:
+15 Jun 2016 13:52:28,359 EDT INFO RemoveRelationshipFragmentController 8-3 john REQUEST_RELATIONSHIPREMOVE_FRAGMENT /openmrs/patientportaltoolkit/patientconnections.page GET Mozilla/5.0 (Macintosh; Intel Mac OS X 10_11_4) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/51.0.2704.84 Safari/537.36
 ```
