@@ -11,6 +11,6 @@ After loading the module, a couple properties are to be set to allow for the ema
 **Sending Email Password** - is the password for the email address from which the emails will be sent through.
 
 ## Workflows
-1. New Connection - When a new Connection is created by a member of Personal Cancer Toolkit, if the newly connected person is already a member of the Toolkit then, they will be informed of the request to connect by the other member, if the newly connected person is not a member of the Toolkit then, they will be sent a username and password to their email address which they can use to log into the portal and change their password on their first login (also they will see the request to connect from the other person in their connections tab).
-2. Message
-3. Contact Us Form
+1. **New Connection** - When a new Connection is created by a member of Personal Cancer Toolkit, if the newly connected person is already a member of the Toolkit then, they will be informed of the request to connect by the other member, if the newly connected person is not a member of the Toolkit then, they will be sent a username and password to their email address which they can use to log into the portal and change their password on their first login (also they will see the request to connect from the other person in their connections tab).
+2. **Message** -  When a message is sent in the portal an email is sent to the person notifying him of a new message in the portal
+3. **Contact Us Form** - When a member submits the contact us form in the portal, the email set in the contactUsEmail will be sent the information submitted.
