@@ -1,3 +1,16 @@
 * [Securing a Server with LetsEncrypt in Digital Ocean for Apache](https://www.digitalocean.com/community/tutorials/how-to-secure-apache-with-let-s-encrypt-on-ubuntu-16-04) - This improves security of data interaction(uses https instead of http in the browser)
 * [Creating a Swap File](http://www.cyberciti.biz/faq/linux-add-a-swap-file-howto/) - This is required some times if a server has very low ram but, higher memory is required temporarily, the swap file helps the process use it to complete the process. If there will be a constant demand for memory, it is advised to increase the ram for the server.
 * To displays all the environmental variables - `printenv`
+* To Send a file to a server box -  `scp pptv4.sql root@104.236.20.45:/home/`
+* To run the SQL file in mysql: 
+```
+mysql -u root -p
+show databases;
+drop database openmrs;
+mysql> create database openmrs;
+mysql> use openmrs;
+mysql> source /home/pptv4.sql
+exit
+```
+* To reload tomcat - `sudo service tomcat6 restart`
+* To check tomcat logs - `sudo tail -n 500 -f /var/log/tomcat6/catalina.out`
