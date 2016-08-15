@@ -10,6 +10,7 @@
 ##Creating a Relationship
 Only a Patient can create a relationship.
 
+![creating a relationship](https://github.com/maurya/openmrs-module-patientportaltoolkit/blob/master/omod/src/main/resources/images/Creating%20a%20Relation.png)
 
 ##Use Case No.1 - Patient to Doctor Relationship
 Dr edit Patient Profile
