@@ -22,7 +22,7 @@
 * If the invited person rejects the request, the connection is considered retired and the connection is not visible to either the patient or the invited person.  
 
 
-![creating a relationship](http://plantuml.com/plantuml/svg/3SlR3G9128NXLhI07Tujmmv6bhX41WYN6Bjt7i-VxznPKVga3hbTLPuFW9ZVyUQw-jL9WQP5MWDjmPeTlmdcf2loM7QsqE6pU0ktg2bb9X-kJRCemBQ13DoR5OBIEf0IUWbWq2nwako_QLximtV_0m00.svg)
+![creating a relationship](http://www.plantuml.com/plantuml/svg/3SlR3G9128NXLhI07Tujmmv6bhX41WYN6Bjt7i-VxznPKVga3hbTLPuFW9ZVyUQw-jL9WQP5MWDjmPeTlmdcf2loM7QsqE6pU0ktg2bb9X-kJRCemBQ13DoR5OBIEf0IUWbWq2nwako_QLximtV_0m00.svg)
 
 ##Use Case No.1 - Patient to Doctor Relationship
 Dr edit Patient Profile
