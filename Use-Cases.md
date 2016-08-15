@@ -22,7 +22,7 @@
 * If the invited person rejects the request, the connection is considered retired and the connection is not visible to either the patient or the invited person.  
 
 
-![creating a relationship](https://github.com/maurya/openmrs-module-patientportaltoolkit/blob/master/omod/src/main/resources/images/Creating%20a%20Relation.png)
+![creating a relationship](http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/maurya/openmrs-module-patientportaltoolkit/master/omod/src/main/resources/uml/createRelationship.puml)
 
 ##Use Case No.1 - Patient to Doctor Relationship
 Dr edit Patient Profile
