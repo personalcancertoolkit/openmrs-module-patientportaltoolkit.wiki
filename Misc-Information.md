@@ -14,3 +14,4 @@ exit
 ```
 * To reload tomcat - `sudo service tomcat6 restart`
 * To check tomcat logs - `sudo tail -n 500 -f /var/log/tomcat6/catalina.out`
+* [To update the wiki with UML documents](http://stackoverflow.com/questions/32203610/how-to-integrate-uml-diagrams-into-gitlab-or-github)
