@@ -5,10 +5,22 @@
 
 **Others** - Participants in the portal who are neither Doctors nor Patients. They should also be invited by the Patients.
 
+**Reseracher** - The setup the initial account for the patients and complete the initial data entry for them before handing off the accounts to the users.
+
+**System Admins** - They should be having access to all the user accounts and the ability to "manage" them
+
 #Relationships/Connections
 
 ##Creating a Relationship
-Only a Patient can create a relationship.
+
+* Only a Patient can create/Invite a connection.
+* If it is the first time for the invited user is being invited/added as relationship in the system, he will be sent an email with the username and password to enter into the system. He will be asked to change the password for the first time.
+* If it is not the first time for the invited user to being invited/added as relationship in the system, he will be sent an email to log into the server to accept pending connection requests in the system.
+* The patient is shown a pending on the connection to indicate the invited person is yet to accept his invitation.
+* The invited person is shown the connection request of the patient with the options to either accept or ignore the request.
+* If the invited person accepts the request, the connection is considered alive and is visible to both the patient and the invited person.
+* If the invited person rejects the request, the connection is considered retired and the connection is not visible to either the patient or the invited person.  
+
 
 ![creating a relationship](https://github.com/maurya/openmrs-module-patientportaltoolkit/blob/master/omod/src/main/resources/images/Creating%20a%20Relation.png)
 
