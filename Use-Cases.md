@@ -59,6 +59,8 @@ Questions:
 ##Use Case No.4 - Requirements & Design
 * Should be able to provide good execise and diet directions/suggestions to patients
 
+Questions:
+* _Where should the content be available? tab? Page? Does this have sharing restrictions?_
 ##Use Case No.6 - Available Farmers Markets and other Healthy Places
 * Based on the user's location through the browser or an entered location be able to search for nearby farmer's markets and other healthy places. 
 * This should filter out bad type of results (Black List).
@@ -73,7 +75,7 @@ Questions:
 
 #Social Networking (SN)
 ##Use Case No.5 - Patients like me 
-* Should be able to sign up for SN - participating to meet other patients like him.
+* Should be able to sign up for SN - participating to meet other patients like him. This should appear as a radio button on the profile bar.
 * Should be able to search/view other patients who joined in this SN program
 * Should be able to edit the security and relationship type. 
 
@@ -83,25 +85,49 @@ Questions:
 
 #Treatments
 ##Use Case No.8
-Dr needs to be able to edit
-Admin edits
+* Patients Should be able to enter their treatments such as 
+  * Edit their General History - Only one general history exists
+  * Add/Edit Surgeries History
+  * Add/Edit Chemotherapy History
+  * Add/Edit Radiation History
+* Dr Should be able to edit patients Treatment Summaries
+* Admin should be able to edit patients treatment summaries
 
 #Appointments
-##Use Case No.9 - Appt
-Reminders
-Timelines
+##Use Case No.9 - Appointments/Reminders/Follow up
+* Should be able to generate and show a list of reminders to the patients based on their treatments
+* Only the appointments to be attended in the previous 3 months to the coming 3 months should be shown to the patient as reminders.
+* Patients should be able to mark as complete and mark as scheduled for the available reminders. If marked as scheduled please show the reminder after the date is done. 
+* Patients should be able to see their previous and future appointments.
+
+Questions:
+* _Should the past and future be shown as a timeline?_
 
 #Symptom Management
 ##Use Case No.10 - Integrate into Portal
+* Patients should be able to enter their symptoms
+* Should integrate it with the current portal
 
 
 
 #Profiles
-## Document Use Case 11 - Researcher 
-## Document Use Case 12 - System Admin
+## Use Case No.11 - Researcher
+* Should do the initial data entry for the patients.
+* Should be able to create a patient and a user in a single form
+
+Questions:
+* _Should they have access to all the patients? is this a temporary account?_
+* Can this profile be merged with System Admin 
+ 
+## Use Case No.12 - System Admin
+
 
 #Communities
-## Use Case No.13 - Content Management of Communities
+## Use Case No.13 - Communities
+* Show a static set of resources for the patient that can be accessed to receive help.
+
+Questions:
+*_How will the content of the communities page will be managed after deployment?_
 
 ##Messages
 
