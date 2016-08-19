@@ -133,18 +133,3 @@ Question:
 Questions:
 *_How will the content of the communities page will be managed after deployment?_
 
-##Messages
-
-Patient - 
-Doctor - 
-Outsider - 
-
-##Followup Care
-
-Patient - 
-Doctor - 
-Outsider - 
-
-## Medical Profile
-
-Patient - 
