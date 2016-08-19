@@ -120,7 +120,11 @@ Questions:
 * Can this profile be merged with System Admin 
  
 ## Use Case No.12 - System Admin
+* Should have access to all patients
+* should be able to maintain everything
 
+Question:
+*_Should he be able to manage the content of communities?_
 
 #Communities
 ## Use Case No.13 - Communities
