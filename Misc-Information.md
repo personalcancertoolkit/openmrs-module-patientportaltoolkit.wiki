@@ -7,10 +7,14 @@
 mysql -u root -p
 show databases;
 drop database openmrs;
-mysql> create database openmrs;
-mysql> use openmrs;
-mysql> source /home/pptv4.sql
+create database openmrs;
+use openmrs;
+source /home/pptv4.sql
 exit
+```
+or 
+```
+ mysql -u root -p openmrs < ppt_v10.sql 
 ```
 * To reload tomcat - `sudo service tomcat6 restart`
 * To check tomcat logs - `sudo tail -n 500 -f /var/log/tomcat6/catalina.out`
@@ -25,3 +29,10 @@ exit
 
 ### Codacy
  * https://www.codacy.com/app/maurya/openmrs-module-patientportaltoolkit
+
+### System Administration
+
+Tomcat logs - 
+```
+sudo tail -fn 1000 tomcat8/catalina.out
+```
