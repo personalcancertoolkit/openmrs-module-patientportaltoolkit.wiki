@@ -32,7 +32,10 @@ or
 
 ### System Administration
 
-Tomcat logs - 
+#### Tomcat logs - 
 ```
 sudo tail -fn 1000 tomcat8/catalina.out
 ```
+#### 504 Gateway Time-out 
+- Check tomcat
+
