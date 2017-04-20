@@ -38,4 +38,9 @@ sudo tail -fn 1000 tomcat8/catalina.out
 ```
 #### 504 Gateway Time-out 
 - Check tomcat
-
+### Timezone Setup
+```
+sudo timedatectl set-timezone America/Indiana/Indianapolis
+sudo apt-get update
+sudo apt-get install ntp
+```
