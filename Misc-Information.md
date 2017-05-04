@@ -1,3 +1,18 @@
+### For Having a custom error page
+* Please edit the uiframework module uiError.jsp page to represent something similar to this:
+```
+<%@ include file="/WEB-INF/template/include.jsp"%>
+<%@ include file="/WEB-INF/template/header.jsp"%>
+
+<h1>There's a Problem</h1>
+
+<h2>Click on this <a href="/openmrs/login.htm">link</a> to go back to the home page</h2>
+
+<%@ include file="/WEB-INF/template/footer.jsp"%>
+```
+***
+
+
 * [Securing a Server with LetsEncrypt in Digital Ocean for Apache](https://www.digitalocean.com/community/tutorials/how-to-secure-apache-with-let-s-encrypt-on-ubuntu-16-04) - This improves security of data interaction(uses https instead of http in the browser)
 * [Creating a Swap File](http://www.cyberciti.biz/faq/linux-add-a-swap-file-howto/) - This is required some times if a server has very low ram but, higher memory is required temporarily, the swap file helps the process use it to complete the process. If there will be a constant demand for memory, it is advised to increase the ram for the server.
 * To displays all the environmental variables - `printenv`
