@@ -59,3 +59,32 @@ sudo timedatectl set-timezone America/Indiana/Indianapolis
 sudo apt-get update
 sudo apt-get install ntp
 ```
+
+### Sample Data entry into Symptom Management
+```
+INSERT INTO `symptom_managment`.`response_data`
+(`id`,
+`user_id`,
+`session_id`,
+`quiz_id`,
+`question_id`,
+`response`,
+`response_link`,
+`mdata_type`,
+`metadata`,
+`timestamp`)
+VALUES
+('x','y', 'z', '100300205', '1003002006', '4', 'Please indicate, on a scale of 0 - 10, the severity of your lack of appetite symptoms during the past week.', 'symptom_report', 'mdata', '2017-05-10 13:00:31'),
+ ('x','y', 'z', '100300205', '1003002009', '3', 'Please indicate, on a scale of 0 - 10, the severity of your lack of appetite symptoms during the past week.', 'symptom_report', 'mdata', '2017-05-10 13:00:48'),
+ ('x','y', 'z', '100300205', '1003002015', '6', 'Please indicate, on a scale of 0 - 10, the severity of your lack of appetite symptoms during the past week.', '', 'mdata', '2017-05-10 13:00:58'),
+ ('x','y', 'z', '100300205', '1003002018', '1', 'Please indicate, on a scale of 0 - 10, the severity of your lack of appetite symptoms during the past week.', '', 'mdata', '2017-05-10 13:01:15'),
+ ('x','y', 'z', '100300205', '1003002021', '6', 'Please indicate, on a scale of 0 - 10, the severity of your lack of appetite symptoms during the past week.', '', 'mdata', '2017-05-10 13:01:25'),
+ ('x','y', 'z', '100300205', '1003002027', '5', 'Please indicate, on a scale of 0 - 10, the severity of your lack of appetite symptoms during the past week.', '', 'mdata', '2017-05-10 13:01:58'),
+ ('x','y', 'z', '100300205', '1003002039', '7', 'Please indicate, on a scale of 0 - 10, the severity of your lack of appetite symptoms during the past week.', 'symptom_report', 'mdata', '2017-05-10 13:02:05'),
+ ('x','y', 'z', '100300205', '1003002042', '4', 'Please indicate, on a scale of 0 - 10, the severity of your lack of appetite symptoms during the past week.', 'symptom_report', 'mdata', '2017-05-10 13:02:19'),
+ ('x','y', 'z', '100300205', '1003002048', '7', 'Please indicate, on a scale of 0 - 10, the severity of your lack of appetite symptoms during the past week.', '', 'mdata', '2017-05-10 13:02:26'),
+ ('x','y', 'z', '100300205', '1003002051', '1', 'Please indicate, on a scale of 0 - 10, the severity of your lack of appetite symptoms during the past week.', 'symptom_report', 'mdata', '2017-05-10 13:02:34'),
+ ('x','y', 'z', '100300205', '1003002069', '8', 'Please indicate, on a scale of 0 - 10, the severity of your lack of appetite symptoms during the past week.', 'symptom_report', 'mdata', '2017-05-10 13:02:47'),
+ ('x','y', 'z', '100300205', '1003002072', '5', 'Please indicate, on a scale of 0 - 10, the severity of your lack of appetite symptoms during the past week.', 'symptom_report', 'mdata', '2017-05-10 13:02:53');
+
+```
