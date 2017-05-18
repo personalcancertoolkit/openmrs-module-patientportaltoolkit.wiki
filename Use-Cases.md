@@ -133,3 +133,11 @@ Question:
 Questions:
 *_How will the content of the communities page will be managed after deployment?_
 
+#Healthy Behavior (Requirements Gathering -> Design -> Sign Off -> Timeline -> Development)
+* Questions about physical activity (half a dozen) and food intake
+* Visually display the data in charts and show relativity with benchmarks
+* Goals?
+* Challenges?
+* Community Interaction over this?
+* Weight?
+* Notifications? 
