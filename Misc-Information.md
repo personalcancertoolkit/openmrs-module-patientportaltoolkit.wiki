@@ -88,3 +88,19 @@ VALUES
  ('x','y', 'z', '100300205', '1003002072', '5', 'Please indicate, on a scale of 0 - 10, the severity of your lack of appetite symptoms during the past week.', 'symptom_report', 'mdata', '2017-05-10 13:02:53');
 
 ```
+
+
+
+Find out if a MySQL connection is using SSL
+
+```
+SELECT processlist_id, processlist_user, processlist_host, connection_type, variable_value AS cipher FROM performance_schema.threads t JOIN performance_schema.status_by_thread sbt ON (t.thread_id = sbt.thread_id AND sbt.variable_name = 'Ssl_cipher_list' ) WHERE connection_type IS NOT NULL\G
+```
+Response should have 
+```
+  processlist_id: 1620
+processlist_user: openmrs_user
+processlist_host: localhost
+ connection_type: SSL/TLS
+          cipher: DHE-RSA-AES256-SHA:DHE-RSA-AES128-SHA:AES128-RMD:DES-CBC3-RMD:DHE-RSA-AES256-RMD:DHE-RSA-AES128-RMD:DHE-RSA-DES-CBC3-RMD:AES256-SHA:RC4-SHA:RC4-MD5:DES-CBC3-SHA:DES-CBC-SHA:EDH-RSA-DES-CBC3-SHA:EDH-RSA-DES-CBC-SHA:AES128-SHA:AES256-RMD
+```
